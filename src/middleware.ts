@@ -33,7 +33,7 @@ export const onRequest = defineMiddleware(async ({ request, redirect }, next) =>
 
   // Caso especial para yummiesone: redirigir a home en inglés
   if (section === 'yummiesone' && lang === 'en') {
-    return redirect('/en');
+    return redirect('/en/');
   }
 
   // Verificar si la ruta existe en la configuración
@@ -66,7 +66,7 @@ export const onRequest = defineMiddleware(async ({ request, redirect }, next) =>
         const correctSlug = slugs[lang];
         const newPathSegments = [...pathSegments];
         newPathSegments[1] = correctSlug;
-        const newPath = '/' + newPathSegments.join('/');
+        const newPath = '/' + newPathSegments.join('/') + '/';
         
         // Redirigir a la URL correcta
         return redirect(newPath);
