@@ -46,7 +46,7 @@ const getTranslatedPath = (targetLocale: Locale) => {
   const currentRoute = pathParts.slice(1).join('/');
   
   // Para la ruta raíz (/es o /en)
-  if (pathParts.length <= 1) return `/${targetLocale}`;
+  if (pathParts.length <= 1) return `/${targetLocale}/`;
 
      // Detectar página de detalle: /lang/seccion/slug (3+ segmentos)
   // En ese caso redirigir al listado en el idioma destino
@@ -60,7 +60,7 @@ const getTranslatedPath = (targetLocale: Locale) => {
     const enSection = detailSections[esSection] ?? esSection;
     if (esSection in detailSections) {
       const targetSection = targetLocale === 'es' ? esSection : enSection;
-      return `/${targetLocale}/${targetSection}`;
+      return `/${targetLocale}/${targetSection}/`;
     }
   }
   
@@ -78,11 +78,17 @@ const getTranslatedPath = (targetLocale: Locale) => {
     currentRoute
   );
   
-  return `/${targetLocale}/${translatedRoute}`;
+  const finalRoute = translatedRoute ? `${translatedRoute}/`.replace(/\/+$/, '/') : '';
+  return `/${targetLocale}/${finalRoute}`;
 };
 
-const esUrl = activeLocale === 'es' ? currentPath : getTranslatedPath('es');
-const enUrl = activeLocale === 'en' ? currentPath : getTranslatedPath('en');
+const ensureTrailingSlash = (url: string) => {
+  if (!url || url === '/') return url;
+  return url.endsWith('/') ? url : `${url}/`;
+};
+
+const esUrl = activeLocale === 'es' ? ensureTrailingSlash(currentPath) : getTranslatedPath('es');
+const enUrl = activeLocale === 'en' ? ensureTrailingSlash(currentPath) : getTranslatedPath('en');
 
 // Usar colores por defecto si no se proporciona configuración
 const textColor = headerColorConfig?.textColor || 'text-white';
@@ -92,7 +98,7 @@ const hoverTextColor = headerColorConfig?.hoverTextColor || 'hover:text-yellow-3
 <div class="language-switcher flex flex-col md:flex-row md:flex-wrap items-center space-y-2 md:space-y-0 md:space-x-2">
   {activeLocale === 'es' && (
     <div class="mt-0 md:mr-2 md:flex md:items-center">
-      <a href="/es/yummiesone" class={`language-link flex items-center transition-all duration-200 ${currentPath.includes('/yummiesone') ? 'bg-quinary text-primary font-semibold' : `${textColor} hover:bg-opacity-10 hover:bg-quinary`}`} title="Yummies One">
+      <a href="/es/yummiesone/" class={`language-link flex items-center transition-all duration-200 ${currentPath.includes('/yummiesone') ? 'bg-quinary text-primary font-semibold' : `${textColor} hover:bg-opacity-10 hover:bg-quinary`}`} title="Yummies One">
         <span class={`${currentPath.includes('/yummiesone') ? 'bg-quinary text-primary font-semibold' : `${textColor} hover:bg-quinary hover:bg-opacity-20`} yummiesone-btn px-2 py-1 rounded-md font-medium border border-current border-opacity-30`}>Yummies One</span>
       </a>
     </div>

@@ -95,7 +95,9 @@
         "title": "",
         "description": "",
         "link": "https://www.snacksyummies.com/productosconcausa/",
-        "countries": ["HN"]
+        "countries": [
+          "HN"
+        ]
       },
       {
         "id": "slide1",
@@ -265,12 +267,7 @@
   "messagetop": [
     {
       "id": "1",
-      "title": "​🔥 Leyendas del sabor desde el día uno.​​",
-      "link": ""
-    },
-    {
-      "id": "2",
-      "title": "🤤 Un Yummies para cada momento 🤤​",
+      "title": "​🎄 Esta Navidad, comparte el sabor Yummies 🎁​​",
       "link": ""
     }
   ],
