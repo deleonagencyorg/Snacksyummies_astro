@@ -1,0 +1,18 @@
+---
+// Publicación de la galería social del Home. No muestra nada si el CMS no tiene
+// una publicación para esta posición.
+import InstagramEmbed from './InstagramEmbed/index.astro';
+
+interface Props {
+  url?: string;
+  image?: string;
+  alt?: string;
+  caption?: string;
+  width?: string;
+  height?: string;
+}
+
+const { url, width = '100%', height = '100%' } = Astro.props;
+---
+
+{url && <InstagramEmbed postUrl={url} width={width} height={height} />}

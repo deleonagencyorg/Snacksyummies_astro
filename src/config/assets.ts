@@ -45,6 +45,16 @@ export const logos = {
 };
 
 
+// Chips flotantes del Home, en el orden en que se colocan en la página
+export const HOME_CHIP_IMAGES = [
+  `${S3_BASE_URL}/taqueritos-chip1.webp`,
+  `${S3_BASE_URL}/taqueritos-chip2.webp`,
+  `${S3_BASE_URL}/zibas-chip3.webp`,
+  `${S3_BASE_URL}/zambos-chip4.webp`,
+  `${S3_BASE_URL}/ranchitas-chip1.webp`,
+  `${S3_BASE_URL}/yummimix-chip1.webp`,
+];
+
 // Enlaces de Redes Sociales
 // Asegúrate de que las URLs de los iconos sean correctas y existan en tu S3_BASE_URL o donde los alojes.
 export const socialMediaIconUrls = {
