@@ -13,6 +13,33 @@
   ],
   "products": [
     {
+      "id": "cappy-hamburguesa",
+      "slug": "cappy-hamburguesa",
+      "pagina": "#",
+      "title": "Cappy Hamburguesa",
+      "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-hamburguesa.webp",
+      "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-hamburguesa.webp",
+      "isNew": true
+    },
+    {
+      "id": "cappy-palitos-chile-toreado",
+      "slug": "cappy-palitos-chile-toreado",
+      "pagina": "#",
+      "title": "Cappy Palitos Chile Toreado",
+      "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-palitos-chile.webp",
+      "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-palitos-chile.webp",
+      "isNew": true
+    },
+    {
+      "id": "zambos-sal-marina",
+      "slug": "zambos-sal-marina",
+      "pagina": "#",
+      "title": "Zambos Sal Marina",
+      "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-sal-marina.webp",
+      "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-sal-marina.webp",
+      "isNew": true
+    },
+    {
       "id": "yummipops-pizza",
       "slug": "yummipops-pizza",
       "pagina": "#",

@@ -92,6 +92,15 @@
             "alt": "Zambos",
             "products": [
                 {
+                    "id": "zambos-sal-marina",
+                    "slug": "zambos-sal-marina",
+                    "pagina": "#",
+                    "title": "Zambos Sal Marina",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-sal-marina.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-sal-marina.webp",
+                    "isNew": true
+                },
+                {
                     "id": "zambos-picositas-con-chile-limon-y-sal",
                     "slug": "zambos-picositas-con-chile-limon-y-sal",
                     "pagina": "https://www.zambos.com/es/productos/zambos-platano-picositas?count=6",
@@ -668,6 +677,24 @@
             "url": "https://www.cappylatam.com/es/",
             "alt": "Cappy",
             "products": [
+                {
+                    "id": "cappy-hamburguesa",
+                    "slug": "cappy-hamburguesa",
+                    "pagina": "#",
+                    "title": "Cappy Hamburguesa",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-hamburguesa.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-hamburguesa.webp",
+                    "isNew": true
+                },
+                {
+                    "id": "cappy-palitos-chile-toreado",
+                    "slug": "cappy-palitos-chile-toreado",
+                    "pagina": "#",
+                    "title": "Cappy Palitos Chile Toreado",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-palitos-chile.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-palitos-chile.webp",
+                    "isNew": true
+                },
                 {
                     "id": "cappy-explosion-de-queso",
                     "slug": "cappy-explosion-de-queso",
