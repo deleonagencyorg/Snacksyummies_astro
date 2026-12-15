@@ -100,6 +100,33 @@
         ]
       },
       {
+        "id": "slide-zambos-sal-marina",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-sal-marina-blog5.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-sal-marina-blog-mobile2.webp",
+        "alt": "Zambos Sal Marina",
+        "title": "",
+        "description": "",
+        "link": "https://www.zambos.com/es/productos/zambos-sal-marina/?count=6"
+      },
+      {
+        "id": "slide-cappy-hamburguesa",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-gorditos-hambuerguesa5.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-gorditos-hambuerguesa-mobile2.webp",
+        "alt": "Cappy Hamburguesa",
+        "title": "",
+        "description": "",
+        "link": "https://www.cappylatam.com/es/productos/cappy-hamburguesa"
+      },
+      {
+        "id": "slide-cappy-palitos-chile-toreado",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-palitos-chile-toreado4.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/cappy-palitos-chile-toreado-mobile2.webp",
+        "alt": "Cappy Palitos Chile Toreado",
+        "title": "",
+        "description": "",
+        "link": "https://www.cappylatam.com/es/productos/cappy-palitos-chile-toreado"
+      },
+      {
         "id": "slide1",
         "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/YPOPS-NACHO-PIZZA_BANNER-DESKTOP.webp",
         "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/YPOPS-NACHO-PIZZA_BANNER-MOBILE.webp",
