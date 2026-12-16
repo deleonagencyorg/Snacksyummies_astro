@@ -62,6 +62,15 @@
                     "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-bufalo-ranch.webp",
                     "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-bufalo-ranch.webp",
                     "isNew": false
+                },
+                {
+                    "id": "taqueritos-lava",
+                    "slug": "taqueritos-lava",
+                    "pagina": "https://www.taqueritos.com/en/products/taqueritos-lava",
+                    "title": "Taqueritos Lava",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-lava.png",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-lava.png",
+                    "isNew": false
                 }
             ]
         },
@@ -98,6 +107,24 @@
                     "title": "Zambos Picositas Con Chile Limón Y Sal",
                     "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-picositas-con-chile-limon-y-sal-2.webp",
                     "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-picositas-con-chile-limon-y-sal-2.webp"
+                },
+                {
+                    "id": "zambos-yuquitas-con-ajo-parmesano",
+                    "slug": "zambos-yuquitas-con-ajo-parmesano",
+                    "pagina": "https://www.zambos.com/es/productos/zambos-yuquitas-con-ajo-parmesano?count=6",
+                    "title": "Zambos Yuquitas Con Ajo Parmesano",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos_yuquita_ajo_parmesano.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos_yuquita_ajo_parmesano.webp",
+                    "isNew": false
+                },
+                {
+                    "id": "zambos-camote-con-sal-marina",
+                    "slug": "zambos-camote-con-sal-marina",
+                    "pagina": "https://www.zambos.com/es/productos/zambos-camote-con-sal-marina?count=6",
+                    "title": "Zambos Camote Con Sal Marina",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/Zambos-camote.png",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/Zambos-camote.png",
+                    "isNew": false
                 },
                 {
                     "id": "zambos-originals",
@@ -200,6 +227,15 @@
                     "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zibas-clasicas-2.webp"
                 },
                 {
+                    "id": "zibas-chile-toreado",
+                    "slug": "zibas-chile-toreado",
+                    "pagina": "https://www.zibaspapas.com/en/products/zibas-chile-toreado",
+                    "title": "Zibas Chile Toreado",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zibas-chile-toreado-2.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zibas-chile-toreado-2.webp",
+                    "isNew": false
+                },
+                {
                     "id": "zibas-crema-y-especias",
                     "slug": "zibas-crema-y-especias",
                     "pagina": "https://www.zibaspapas.com/en/products/zibas-crema-y-especias",
@@ -257,6 +293,15 @@
                     "title": "Del Rancho Picositos",
                     "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/delrancho-picositos-2.webp",
                     "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/delrancho-picositos-2.webp"
+                },
+                {
+                    "id": "delrancho-salsa-verde",
+                    "slug": "delrancho-salsa-verde",
+                    "pagina": "#",
+                    "title": "Del Rancho Salsa Verde",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/chicharones_salsa_verde.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/chicharones_salsa_verde.webp",
+                    "isNew": false
                 }
             ]
         },
@@ -324,6 +369,15 @@
                     "title": "Ranchitas Nacho Cinema",
                     "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/ranchitas-cinema.webp",
                     "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/ranchitas-cinema.webp"
+                },
+                {
+                    "id": "ranchitas-buffalo-ranch",
+                    "slug": "ranchitas-buffalo-ranch",
+                    "pagina": "https://www.ranchitas.com/en/products/ranchitas-buffalo-ranch",
+                    "title": "Ranchitas Buffalo Ranch",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/ranchitas-buffalo-ranch-2.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/ranchitas-buffalo-ranch-2.webp",
+                    "isNew": false
                 },
                 {
                     "id": "ranchitas-chile-toreado",
@@ -511,6 +565,14 @@
                     "title": "Yummipops Palomitas de Maíz Queso",
                     "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummipops-palomitas-de-maiz-queso-2.webp",
                     "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummipops-palomitas-de-maiz-queso-2.webp"
+                },
+                {
+                    "id": "yummipops-palomitas-de-maiz-chile-toreado",
+                    "slug": "yummipops-palomitas-de-maiz-chile-toreado",
+                    "pagina": "#",
+                    "title": "Yummipops Palomitas de Maíz Chile Toreado",
+                    "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummi-chile-toreado.webp",
+                    "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummi-chile-toreado.webp"
                 }
             ]
         },
