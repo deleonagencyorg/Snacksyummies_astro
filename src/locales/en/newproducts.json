@@ -47,31 +47,6 @@
       "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/Yummi_pops_Pizza400x500.webp",
       "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/Yummi_pops_Pizza400x500.webp",
       "isNew": true
-    },
-    {
-      "id": "yummipops-palomitas-de-maiz-chile-toreado",
-      "slug": "yummipops-palomitas-de-maiz-chile-toreado",
-      "title": "Yummipops Palomitas de Maíz Chile Toreado",
-      "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummi-chile-toreado.webp",
-      "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummi-chile-toreado.webp",
-      "isNew": false
-    },
-    {
-      "id": "taqueritos-buffalo-ranch",
-      "slug": "taqueritos-buffalo-ranch",
-      "title": "Taqueritos Buffalo Ranch",
-      "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-bufalo-ranch.webp",
-      "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-bufalo-ranch.webp",
-      "isNew": false,
-      "pagina": "https://www.taqueritos.com/en/products/taqueritos-buffalo-ranch"
-    },
-    {
-      "id": "yummi-nut-sabor-a-chile-toreado",
-      "alt": "Yummi Nut Sabor A Chile Toreado",
-      "image": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummi-nuts-chile-toreado.webp",
-      "imageMobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/yummi-nuts-chile-toreado.webp",
-      "isNew": false,
-      "pagina": "https://www.yumminuts.com/en/products/yummi-nuts-mani-japones-con-sabor-a-chile-toreado/"
     }
   ]
 }

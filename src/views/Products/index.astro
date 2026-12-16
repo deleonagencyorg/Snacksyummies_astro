@@ -28,7 +28,15 @@ interface Brand {
   }>;
 }
 
-const brandsData = t('brands', { namespace: 'brands', locale: currentLang }) as Brand[] || [];
+const rawBrandsData = t('brands', { namespace: 'brands', locale: currentLang }) as Brand[] || [];
+
+// Orden de marcas en la página de productos: las listadas van primero, el resto conserva su orden
+const BRAND_PRIORITY = ['taqueritos', 'zambos', 'cappy'];
+const brandRank = (id: string) => {
+  const i = BRAND_PRIORITY.indexOf(id);
+  return i === -1 ? BRAND_PRIORITY.length : i;
+};
+const brandsData = [...rawBrandsData].sort((a, b) => brandRank(a.id) - brandRank(b.id));
 
 // Función para normalizar títulos con acentos
 function normalizeTitle(input: string): string {
